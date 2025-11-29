@@ -1,0 +1,3 @@
+git remote set-url origin https://github.com/P123yu/database-migration-from-postgres-to-mysql.git
+git remote -v  // You should see your P123yu link now, not saranyakalaiselvan
+git push -u origin main
